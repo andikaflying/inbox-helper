@@ -43,7 +43,7 @@ The sample data is in the `own_file` folder, in the project root.
 | `salary_range.csv`       | Mock list of job positions, with each role's salary range and whether it is open or closed.                                                                        |
 | `candidate_status.csv`   | Mock list of candidates, with each one's role, application status and stage. The app finds a candidate by their email address.                                     |
 
-The AI's rules come from the **AI Tool Explanation** section of `Final directive.md`, in the project root.
+The AI's rules come from the **AI Tool Explanation** section of `Final directive.md`.
 
 ## How it works
 
