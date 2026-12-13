@@ -1,0 +1,33 @@
+candidate_id,candidate_name,email,role_id,application_status,candidate_stage,applied_date,last_updated
+CAND-001,Rina Wulandari,rina.wulandari@example.com,ENG-002,Shortlisted for technical interview,first application,2026-11-16,2026-12-04
+CAND-002,Budi Santoso,budi.santoso@example.com,ENG-002,Shortlisted for technical interview,first application,2026-11-17,2026-12-04
+CAND-003,Sarah Halim,sarah.halim@example.com,ENG-002,Technical interview scheduled,first application,2026-11-12,2026-12-02
+CAND-004,Kevin Pratama,kevin.pratama@example.com,ENG-002,Technical interview scheduled,first application,2026-11-13,2026-12-03
+CAND-005,Dimas Ardiansyah,dimas.ardiansyah@example.com,ENG-005,Technical interview scheduled,first application,2026-11-18,2026-12-05
+CAND-006,Ayu Lestari,ayu.lestari@example.com,DAT-002,Shortlisted for technical interview,first application,2026-11-20,2026-12-04
+CAND-007,Jason Tan,jason.tan@example.com,ENG-008,Shortlisted for technical interview,first application,2026-11-21,2026-12-05
+CAND-008,Nadia Putri,nadia.putri@example.com,ENG-002,Technical interview scheduled,first application,2026-11-10,2026-12-01
+CAND-009,Rizky Maulana,rizky.maulana@example.com,ENG-007,Shortlisted for technical interview,first application,2026-11-22,2026-12-06
+CAND-010,Fajar Nugroho,fajar.nugroho@example.com,ENG-002,Applied - under review,first application,2026-11-25,2026-11-25
+CAND-011,Tiara Anggraini,tiara.anggraini@example.com,PRD-001,Passed HR screening - shortlisted for interview,first application,2026-11-14,2026-12-03
+CAND-012,Yuni Rahma,yuni.rahma@example.com,ENG-002,Applied - under review,first application,2026-11-28,2026-11-28
+CAND-013,Bayu Saputra,bayu.saputra@example.com,DAT-001,Not selected after HR screening,first application,2026-11-15,2026-12-08
+CAND-014,Citra Dewi,citra.dewi@example.com,ENG-002,Applied - under review,first application,2026-12-01,2026-12-01
+CAND-015,Irene Susanto,irene.susanto@example.com,ENG-002,Shortlisted for technical interview,first application,2026-11-19,2026-12-04
+CAND-016,Maya Anjani,maya.anjani@example.com,DSN-001,Applied - documents incomplete,first application,2026-12-05,2026-12-05
+CAND-017,Nico Hartono,nico.hartono@example.com,ENG-002,Applied - documents incomplete,first application,2026-12-06,2026-12-06
+CAND-018,Olivia Chandra,olivia.chandra@example.com,PRD-002,Offer sent - waiting for signature,offer received,2026-10-28,2026-12-07
+CAND-019,Putra Aditya,putra.aditya@example.com,ENG-010,Offer signed - onboarding,offer signed,2026-10-20,2026-12-09
+CAND-020,Reza Firmansyah,reza.firmansyah@example.com,ENG-008,Offer signed - onboarding,offer signed,2026-10-22,2026-12-08
+CAND-021,Salsa Nabila,salsa.nabila@example.com,DSN-002,Applied - under review,first application,2026-12-07,2026-12-07
+CAND-022,Umar Faruq,umar.faruq@example.com,ENG-002,Shortlisted for technical interview,first application,2026-11-11,2026-12-02
+CAND-023,Vina Oktaviani,vina.oktaviani@example.com,MKT-001,Applied - under review,first application,2026-11-30,2026-11-30
+CAND-024,Wahyu Setiawan,wahyu.setiawan@example.com,ENG-002,Technical interview scheduled,first application,2026-11-16,2026-12-06
+CAND-025,Arif Budiman,arif.budiman@example.com,ENG-003,Not selected after final interview,first application,2026-10-15,2026-12-07
+CAND-026,Dina Marlina,dina.marlina@example.com,FIN-001,Offer sent - waiting for signature,offer received,2026-10-30,2026-12-08
+CAND-027,Erwin Sitompul,erwin.sitompul@example.com,SLS-001,Offer signed - onboarding,offer signed,2026-10-25,2026-12-09
+CAND-028,Hana Prameswari,hana.prameswari@example.com,MKT-002,Applied - under review,first application,2026-11-05,2026-11-05
+CAND-029,Ilham Saputra,ilham.saputra@example.com,ENG-011,Shortlisted for final interview,first application,2026-11-08,2026-12-07
+CAND-030,Joanna Kusuma,joanna.kusuma@example.com,DAT-004,Withdrawn by candidate,first application,2026-11-02,2026-11-27
+CAND-031,Yudi Hartanto,yudi.hartanto@example.com,OPS-001,Not selected after HR screening,first application,2026-11-09,2026-11-26
+CAND-032,Lukman Hakim,lukman.hakim@example.com,ENG-002,Applied - under review,first application,2026-12-02,2026-12-02

@@ -1,0 +1,29 @@
+role_id,department,role_name,level,currency,salary_min_monthly,salary_max_monthly,pay_period,role_status
+ENG-001,Engineering,Backend Engineer,Junior,USD,550,800,monthly,open
+ENG-002,Engineering,Backend Engineer,Mid,USD,950,1400,monthly,open
+ENG-003,Engineering,Backend Engineer,Senior,USD,1550,2200,monthly,open
+ENG-004,Engineering,Frontend Engineer,Junior,USD,550,800,monthly,open
+ENG-005,Engineering,Frontend Engineer,Mid,USD,900,1300,monthly,open
+ENG-006,Engineering,Frontend Engineer,Senior,USD,1500,2050,monthly,closed
+ENG-007,Engineering,Mobile Engineer (Android/iOS),Mid,USD,950,1450,monthly,open
+ENG-008,Engineering,DevOps Engineer,Mid,USD,1050,1550,monthly,open
+ENG-009,Engineering,QA Engineer,Junior,USD,450,700,monthly,closed
+ENG-010,Engineering,QA Engineer,Mid,USD,750,1050,monthly,open
+ENG-011,Engineering,Engineering Manager,Lead,USD,2500,3450,monthly,open
+DAT-001,Data,Data Analyst,Junior,USD,500,750,monthly,open
+DAT-002,Data,Data Analyst,Mid,USD,800,1200,monthly,open
+DAT-003,Data,Data Scientist,Senior,USD,1750,2400,monthly,closed
+DAT-004,Data,Machine Learning Engineer,Mid,USD,1250,1900,monthly,open
+PRD-001,Product,Product Manager,Mid,USD,1250,1750,monthly,open
+PRD-002,Product,Product Manager,Senior,USD,1900,2600,monthly,open
+DSN-001,Design,UI/UX Designer,Junior,USD,450,700,monthly,open
+DSN-002,Design,UI/UX Designer,Mid,USD,750,1100,monthly,open
+MKT-001,Marketing,Digital Marketing Specialist,Mid,USD,550,900,monthly,open
+MKT-002,Marketing,Content Writer,Junior,USD,400,550,monthly,closed
+SLS-001,Sales,Account Executive,Mid,USD,600,950,monthly,open
+HRD-001,People,HR Generalist,Mid,USD,550,850,monthly,open
+HRD-002,People,Talent Acquisition Specialist,Mid,USD,600,950,monthly,open
+FIN-001,Finance,Finance & Accounting Staff,Junior,USD,400,600,monthly,open
+FIN-002,Finance,Finance Manager,Senior,USD,1900,2500,monthly,open
+OPS-001,Operations,Customer Support Specialist,Junior,USD,350,450,monthly,open
+OPS-002,Operations,Operations Lead,Lead,USD,1100,1600,monthly,closed
